@@ -9,6 +9,14 @@ in our case.
 
 4) `npx cap open android` - opens the app in Android Studio
 
+5) Under Android Studio Build menu, select `Generate Signed Bundle/APK..` The app needs to be signed with the original Keystore and authorized with passwords for both the Keystore and the Key passwords. The app version will need to be incremented in `AndroidManifest.xml` file under `app/src` otherwise Google Play Console will reject it on upload.
+
+6) In Google Play Console:
+a) select the U-pon app
+b) select Release Management -> App Releases
+c) tap MANAGE button on Production card
+d) tap CREATE NEW RELEASE
+e) and proceed with instructions here
 
 # iOS
 
